@@ -1,9 +1,9 @@
 {
   "repository": "yuuki/ipneigh_exporter/complexity",
   "ref": "refs/heads/main",
-  "commit": "2fb50d55c312b1e052373b06732dcffee2f751f0",
+  "commit": "374aba0b5bc0b53e051182a7445e08bbadb94fc8",
   "base_ref": "refs/heads/main",
-  "timestamp": "2026-12-28T11:54:43.599999499Z",
+  "timestamp": "2026-12-28T13:43:10.436628209Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
